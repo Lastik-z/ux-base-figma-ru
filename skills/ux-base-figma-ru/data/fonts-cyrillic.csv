@@ -1,0 +1,294 @@
+family,category,styles,variable,rank
+Roboto,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,2
+Inter,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,3
+Open Sans,Sans Serif,300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,yes,3
+Roboto Mono,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,4
+Arimo,Sans Serif,400 400i 500 500i 600 600i 700 700i,yes,5
+Montserrat,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,5
+Noto Sans,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,6
+Rubik,Sans Serif,300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,7
+Merriweather,Serif,300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,9
+Noto Sans JP,Sans Serif,100 200 300 400 500 600 700 800 900,yes,9
+Oswald,Sans Serif,200 300 400 500 600 700,yes,9
+Raleway,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,10
+Roboto Condensed,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,10
+Lora,Serif,400 400i 500 500i 600 600i 700 700i,yes,11
+Noto Sans TC,Sans Serif,100 200 300 400 500 600 700 800 900,yes,12
+Nunito,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,15
+Source Sans 3,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,15
+Jost,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,16
+Playfair Display,Serif,400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,16
+PT Sans,Sans Serif,400 400i 700 700i,no,16
+JetBrains Mono,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,yes,18
+Fira Sans,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,no,19
+Noto Sans KR,Sans Serif,100 200 300 400 500 600 700 800 900,yes,20
+Source Code Pro,Monospace,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,20
+Noto Serif,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,21
+Manrope,Sans Serif,200 300 400 500 600 700 800,yes,22
+Noto Sans SC,Sans Serif,100 200 300 400 500 600 700 800 900,yes,24
+Nunito Sans,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,26
+Roboto Slab,Serif,100 200 300 400 500 600 700 800 900,yes,28
+Mulish,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,30
+Ubuntu,Sans Serif,300 300i 400 400i 500 500i 700 700i,no,32
+Exo 2,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,33
+Source Serif 4,Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,37
+Overpass,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,38
+PT Sans Narrow,Sans Serif,400 700,no,39
+Caveat,Handwriting,400 500 600 700,yes,40
+M PLUS 1p,Sans Serif,100 300 400 500 700 800 900,no,47
+Alumni Sans,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,49
+Cormorant Garamond,Serif,300 300i 400 400i 500 500i 600 600i 700 700i,yes,49
+Noto Serif JP,Serif,200 300 400 500 600 700 800 900,yes,53
+Spectral,Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,no,53
+IBM Plex Sans,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,56
+Noto Serif KR,Serif,200 300 400 500 600 700 800 900,yes,56
+EB Garamond,Serif,400 400i 500 500i 600 600i 700 700i 800 800i,yes,58
+Vollkorn,Serif,400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,58
+Zen Kaku Gothic New,Sans Serif,300 400 500 700 900,no,58
+Fira Code,Monospace,300 400 500 600 700,yes,60
+Play,Sans Serif,400 700,no,62
+IBM Plex Mono,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,no,63
+Russo One,Sans Serif,400,no,64
+Unbounded,Sans Serif,200 300 400 500 600 700 800 900,yes,67
+Roboto Flex,Sans Serif,100 200 300 400 500 600 700 800 900 1000,yes,68
+PT Serif,Serif,400 400i 700 700i,no,71
+Tenor Sans,Sans Serif,400,no,71
+Zen Maru Gothic,Sans Serif,300 400 500 700 900,no,71
+Roboto Serif,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,76
+Libre Franklin,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,77
+Literata,Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,80
+Montserrat Alternates,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,no,81
+Zen Old Mincho,Serif,400 500 600 700 900,no,83
+Lobster,Display,400,no,84
+Noto Sans Display,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,86
+Alegreya,Serif,400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,87
+Comfortaa,Display,300 400 500 600 700,yes,88
+Playfair Display SC,Serif,400 400i 700 700i 900 900i,no,88
+Dela Gothic One,Display,400,no,93
+Inter Tight,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,93
+Forum,Display,400,no,94
+Onest,Sans Serif,100 200 300 400 500 600 700 800 900,yes,95
+Poiret One,Display,400,no,95
+El Messiri,Sans Serif,400 500 600 700,yes,96
+Geist Mono,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,96
+Golos Text,Sans Serif,400 500 600 700 800 900,yes,96
+BIZ UDPGothic,Sans Serif,400 700,no,100
+Istok Web,Sans Serif,400 400i 700 700i,no,100
+Old Standard TT,Serif,400 400i 700,no,101
+Bitter,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,102
+IBM Plex Serif,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,no,106
+Ubuntu Mono,Monospace,400 400i 700 700i,no,106
+Cousine,Monospace,400 400i 700 700i,no,109
+Geist,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,109
+Fira Mono,Monospace,400 500 700,no,110
+STIX Two Text,Serif,400 400i 500 500i 600 600i 700 700i,yes,110
+Noto Serif TC,Serif,200 300 400 500 600 700 800 900,yes,111
+Anonymous Pro,Monospace,400 400i 700 700i,no,112
+Murecho,Sans Serif,100 200 300 400 500 600 700 800 900,yes,115
+Noto Serif SC,Serif,200 300 400 500 600 700 800 900,yes,115
+Geologica,Sans Serif,100 200 300 400 500 600 700 800 900,yes,117
+Sofia Sans Extra Condensed,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,118
+M PLUS Rounded 1c,Sans Serif,100 300 400 500 700 800 900,no,119
+Pangolin,Handwriting,400,no,120
+Sofia Sans,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,122
+Zen Kaku Gothic Antique,Sans Serif,300 400 500 700 900,no,124
+News Cycle,Sans Serif,400 700,no,127
+LINE Seed JP,Sans Serif,100 400 700 800,no,129
+Press Start 2P,Display,400,no,130
+Fira Sans Condensed,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,no,133
+Pacifico,Handwriting,400,no,133
+Alegreya Sans SC,Sans Serif,100 100i 300 300i 400 400i 500 500i 700 700i 800 800i 900 900i,no,135
+Andika,Sans Serif,400 400i 700 700i,no,136
+Tinos,Serif,400 400i 700 700i,no,138
+Arsenal,Sans Serif,400 400i 700 700i,no,142
+Charis SIL,Serif,400 400i 700 700i,no,143
+Gothic A1,Sans Serif,100 200 300 400 500 600 700 800 900,no,144
+IBM Plex Sans JP,Sans Serif,100 200 300 400 500 600 700,no,144
+Ruda,Sans Serif,400 500 600 700 800 900,yes,145
+Playfair,Serif,300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,146
+Amatic SC,Handwriting,400 700,no,147
+Yuji Mai,Serif,400,no,149
+Noto Sans Mono,Sans Serif,100 200 300 400 500 600 700 800 900,yes,151
+Sofia Sans Semi Condensed,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,154
+Rubik Mono One,Sans Serif,400,no,160
+Advent Pro,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,162
+Sawarabi Gothic,Sans Serif,400,no,163
+Tektur,Display,400 500 600 700 800 900,yes,165
+Hina Mincho,Serif,400,no,175
+Ubuntu Condensed,Sans Serif,400,no,180
+Didact Gothic,Sans Serif,400,no,182
+Great Vibes,Handwriting,400,no,183
+Kosugi Maru,Sans Serif,400,no,184
+Cormorant,Serif,300 300i 400 400i 500 500i 600 600i 700 700i,yes,187
+Rampart One,Display,400,no,187
+Sofia Sans Condensed,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,188
+Zen Antique,Serif,400,no,189
+PT Mono,Monospace,400,no,196
+Jura,Sans Serif,300 400 500 600 700,yes,200
+Podkova,Serif,400 500 600 700 800,yes,204
+Neucha,Handwriting,400,no,205
+Alegreya Sans,Sans Serif,100 100i 300 300i 400 400i 500 500i 700 700i 800 800i 900 900i,no,208
+Sansation,Sans Serif,300 300i 400 400i 700 700i,no,210
+Alegreya SC,Serif,400 400i 500 500i 700 700i 800 800i 900 900i,no,212
+Noto Sans HK,Sans Serif,100 200 300 400 500 600 700 800 900,yes,213
+Pixelify Sans,Display,400 500 600 700,yes,213
+Ruslan Display,Display,400,no,215
+Shantell Sans,Display,300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,yes,220
+Marmelad,Sans Serif,400,no,226
+Kurale,Serif,400,no,227
+Noto Serif Display,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,227
+Prata,Serif,400,no,228
+Gabriela,Serif,400,no,232
+Yanone Kaffeesatz,Sans Serif,200 300 400 500 600 700,yes,232
+Kaisei Tokumin,Serif,400 500 700 800,no,234
+Ubuntu Sans,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,yes,235
+Zen Kurenaido,Sans Serif,400,no,242
+Oranienbaum,Serif,400,no,248
+Zen Antique Soft,Serif,400,no,250
+Alice,Serif,400,no,253
+Cuprum,Sans Serif,400 400i 500 500i 600 600i 700 700i,yes,258
+Kaisei Decol,Serif,400 500 700,no,259
+Rubik Dirt,Display,400,no,259
+Nata Sans,Sans Serif,100 200 300 400 500 600 700 800 900,yes,270
+Wix Madefor Display,Sans Serif,400 500 600 700 800,yes,275
+Vollkorn SC,Serif,400 600 700 900,no,276
+Wix Madefor Text,Sans Serif,400 400i 500 500i 600 600i 700 700i 800 800i,yes,282
+Viaoda Libre,Display,400,no,284
+Spectral SC,Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i,no,294
+PT Sans Caption,Sans Serif,400 700,no,304
+Bellota,Display,300 300i 400 400i 700 700i,no,305
+Commissioner,Sans Serif,100 200 300 400 500 600 700 800 900,yes,312
+Kiwi Maru,Serif,300 400 500,no,312
+Rubik Doodle Shadow,Display,400,no,314
+Philosopher,Sans Serif,400 400i 700 700i,no,316
+Overpass Mono,Monospace,300 400 500 600 700,yes,321
+Cascadia Code,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,326
+Carlito,Sans Serif,400 400i 700 700i,no,328
+Prosto One,Display,400,no,343
+PT Serif Caption,Serif,400 400i,no,343
+Moderustic,Sans Serif,300 400 500 600 700 800,yes,345
+Bona Nova SC,Serif,400 400i 700,no,347
+Comforter,Handwriting,400,no,349
+Libertinus Sans,Sans Serif,400 400i 700,no,358
+BIZ UDGothic,Sans Serif,400 700,no,364
+LXGW WenKai TC,Handwriting,300 400 700,no,364
+Klee One,Handwriting,400 600,no,367
+Science Gothic,Sans Serif,100 200 300 400 500 600 700 800 900,yes,367
+Yeseva One,Display,400,no,370
+DotGothic16,Sans Serif,400,no,379
+Seymour One,Sans Serif,400,no,387
+Rubik Glitch,Display,400,no,393
+Cormorant SC,Serif,300 400 500 600 700,no,396
+Noto Serif HK,Serif,200 300 400 500 600 700 800 900,yes,396
+Kosugi,Sans Serif,400,no,397
+Brygada 1918,Serif,400 400i 500 500i 600 600i 700 700i,yes,400
+Rubik Wet Paint,Display,400,no,401
+Train One,Display,400,no,401
+Cormorant Infant,Serif,300 300i 400 400i 500 500i 600 600i 700 700i,yes,403
+Comforter Brush,Handwriting,400,no,407
+Playpen Sans,Handwriting,100 200 300 400 500 600 700 800,yes,407
+LXGW WenKai Mono TC,Monospace,300 400 700,no,431
+Arsenal SC,Sans Serif,400 400i 700 700i,no,432
+Stalinist One,Display,400,no,433
+Flow Rounded,Display,400,no,445
+Fira Sans Extra Condensed,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,no,451
+Lunasima,Sans Serif,400 700,no,451
+Bad Script,Handwriting,400,no,457
+Gidole,Sans Serif,400,no,457
+Rubik Vinyl,Display,400,no,460
+Triodion,Display,400,no,461
+Cascadia Mono,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,464
+Ysabeau,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,465
+Rubik Beastly,Display,400,no,470
+Hachi Maru Pop,Handwriting,400,no,474
+Marck Script,Handwriting,400,no,480
+Rubik Burned,Display,400,no,481
+Handjet,Display,100 200 300 400 500 600 700 800 900,yes,492
+LXGW Marker Gothic,Sans Serif,400,no,492
+Huninn,Sans Serif,400,no,493
+Iosevka Charon Mono,Monospace,300 300i 400 400i 500 500i 700 700i,no,501
+Yuji Boku,Serif,400,no,501
+Monomakh,Display,400,no,508
+UoqMunThenKhung,Serif,400,no,510
+Rubik Maze,Display,400,no,516
+Rubik Spray Paint,Display,400,no,519
+Libertinus Serif,Serif,400 400i 600 600i 700 700i,no,520
+Libertinus Serif Display,Display,400,no,521
+Rubik Maps,Display,400,no,525
+Ysabeau Infant,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,526
+Yuji Syuku,Serif,400,no,531
+Rubik Storm,Display,400,no,542
+Piazzolla,Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,554
+Comic Relief,Display,400 700,no,560
+Iosevka Charon,Monospace,300 300i 400 400i 500 500i 700 700i,no,565
+Kelly Slab,Display,400,no,573
+Kablammo,Display,400,yes,580
+Orelega One,Display,400,no,592
+Rubik Bubbles,Display,400,no,597
+Cormorant Unicase,Serif,300 400 500 600 700,no,599
+Ysabeau SC,Sans Serif,1 100 200 300 400 500 600 700 800 900 1000,yes,614
+Balsamiq Sans,Display,400 400i 700 700i,no,617
+Days One,Sans Serif,400,no,624
+Rubik Broken Fax,Display,400,no,625
+Yomogi,Handwriting,400,no,630
+Tiny5,Sans Serif,400,no,636
+Reggae One,Display,400,no,640
+Nobile,Sans Serif,400 400i 500 500i 700 700i,no,642
+Bona Nova,Serif,400 400i 700,no,646
+Pattaya,Sans Serif,400,no,655
+Stick,Sans Serif,400,no,666
+Gentium Book Plus,Serif,400 400i 700 700i,no,689
+BIZ UDPMincho,Serif,400 700,no,693
+Victor Mono,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,698
+Pochaevsk,Display,400,no,708
+Chiron GoRound TC,Sans Serif,200 300 400 500 600 700 800 900,yes,714
+BIZ UDMincho,Serif,400 700,no,724
+Chocolate Classical Sans,Sans Serif,400,no,725
+Gentium Plus,Serif,400 400i 700 700i,no,738
+Scada,Sans Serif,400 400i 700 700i,no,756
+Underdog,Display,400,no,764
+Bellota Text,Display,300 300i 400 400i 700 700i,no,779
+Climate Crisis,Display,400,yes,790
+Flow Circular,Display,400,no,791
+TikTok Sans,Sans Serif,300 400 500 600 700 800 900,yes,799
+Kaisei HarunoUmi,Serif,400 500 700,no,802
+SN Pro,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,803
+Akt,Sans Serif,100 200 300 400 500 600 700 800 900,yes,808
+Rubik Moonrocks,Display,400,no,824
+Alumni Sans SC,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,828
+Alumni Sans Pinstripe,Sans Serif,400 400i,no,836
+WDXL Lubrifont JP N,Sans Serif,400,no,844
+Kaisei Opti,Serif,400 500 700,no,851
+Alumni Sans Collegiate One,Sans Serif,400 400i,no,882
+Rubik Iso,Display,400,no,892
+Ponomar,Display,400,no,906
+Ubuntu Sans Mono,Monospace,400 400i 500 500i 600 600i 700 700i,yes,908
+Rubik Distressed,Display,400,no,909
+Rubik Gemstones,Display,400,no,948
+Martian Mono,Monospace,100 200 300 400 500 600 700 800,yes,965
+Flow Block,Display,400,no,966
+Chiron Sung HK,Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,968
+Rubik Puddles,Display,400,no,973
+Rubik Doodle Triangles,Display,400,no,986
+Lilex,Monospace,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i,yes,991
+Shafarik,Display,400,no,1024
+Ysabeau Office,Sans Serif,1 1i 100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i 1000 1000i,yes,1053
+Ledger,Serif,400,no,1143
+Liter,Sans Serif,400,no,1289
+Cactus Classical Serif,Serif,400,no,1346
+Montserrat Underline,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,1375
+Rubik Scribble,Display,400,no,1387
+Oi,Display,400,no,1495
+Chiron Hei HK,Sans Serif,200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,1536
+Pliant,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,1608
+Rubik Pixels,Display,400,no,1618
+WDXL Lubrifont SC,Sans Serif,400,no,1620
+Rubik Glitch Pop,Display,400,no,1702
+Rubik 80s Fade,Display,400,no,1726
+WDXL Lubrifont TC,Sans Serif,400,no,1758
+Rubik Microbe,Display,400,no,1852
+Rubik Marker Hatch,Display,400,no,1864
+Finlandica Text,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,1883
+Rubik Lines,Display,400,no,1895
+Tuffy,Sans Serif,400 400i 700 700i,no,1928
+Finlandica Headline,Sans Serif,100 100i 200 200i 300 300i 400 400i 500 500i 600 600i 700 700i 800 800i 900 900i,yes,1976

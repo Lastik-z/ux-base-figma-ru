@@ -1,0 +1,5 @@
+# Личное: не публикуется
+my-rules.md
+.DS_Store
+__pycache__/
+*.skill
